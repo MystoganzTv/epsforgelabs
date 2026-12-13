@@ -12,3 +12,10 @@ Static one-page site (HTML + CSS, no build step).
 Preview locally: open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
 
 Privacy and Terms still need a lawyer review (marked with `TODO` comments).
+
+## No borrar
+
+`google3287654ef701dc74.html` es la verificación de la web en Google Search Console
+(cuenta de Gmail principal, 13-dic-2026). Google lo vuelve a mirar cada cierto tiempo:
+si falta, quita la verificación. Tiene que quedarse en la raíz, con ese nombre y sin
+cambiar lo que lleva dentro.
